@@ -1,6 +1,6 @@
 [package]
 name = "lfs-dal"
-version = "0.1.5"
+version = "0.1.6"
 edition = "2021"
 description = "A custom transfer agent for Git LFS powered by OpenDAL."
 license = "MIT"
@@ -20,7 +20,7 @@ opendal = {  version = "0.56.0", features = ["services-azblob", "services-dropbo
 serde = "1.0.204"
 serde_json = "1.0.120"
 simplelog = "0.12.2"
-tokio = { version = "1.39.2", features = ["fs", "io-std", "macros", "rt-multi-thread"] }
+tokio = { version = "1.52.1", features = ["fs", "io-std", "macros", "rt-multi-thread"] }
 tokio-util = { version = "0.7.11", features = ["compat"] }
 
 [dev-dependencies]
