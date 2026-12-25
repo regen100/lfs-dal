@@ -95,7 +95,7 @@ impl Agent {
 }
 
 async fn send_response(sender: &tokio::sync::mpsc::Sender<String>, msg: String) {
-    debug!("response: {}", &msg);
+    debug!("response: {}", msg);
     sender.send(msg).await.unwrap();
 }
 
