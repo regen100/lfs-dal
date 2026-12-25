@@ -40,7 +40,8 @@ async fn run() -> Result<()> {
     }
     if cli.list {
         let mut schemes: Vec<&str> = vec![
-            "azblob", "dropbox", "fs", "gcs", "gdrive", "memory", "onedrive", "s3", "webdav", "webhdfs"
+            "azblob", "dropbox", "fs", "gcs", "gdrive", "memory", "onedrive", "s3", "webdav",
+            "webhdfs",
         ];
         schemes.sort();
         println!("{}", schemes.join("\n"));
